@@ -10,7 +10,7 @@
 
 # OpenBurningSuite中文版 下载列表 (Download List)
 
-> 最后同步时间 (Last Sync Time): Wed Dec  9 22:49:46 UTC 2026
+> 最后同步时间 (Last Sync Time): Thu Dec 10 10:54:23 UTC 2026
 
 
 | 资源名称 (Resource) | 版本 (Version) | 下载链接 (Download) | 说明 (Description) |
